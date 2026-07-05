@@ -1,0 +1,13 @@
+[package]
+name = "weifmt"
+version = "0.1.0"
+edition = "2021"
+authors = ["Ethan L."]
+description = "Format integer wei amounts into exact decimal ether strings."
+license = "MIT"
+
+[[bin]]
+name = "weifmt"
+path = "src/main.rs"
+
+[dependencies]
